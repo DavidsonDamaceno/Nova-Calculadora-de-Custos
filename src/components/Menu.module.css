@@ -1,0 +1,143 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+}
+
+.content {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #4a9eff 0%, #7bb3ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: bold;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #a0a0a0;
+  margin-bottom: 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.button {
+  background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%);
+  border: 2px solid #333333;
+  border-radius: 12px;
+  padding: 30px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  color: #e0e0e0;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #252525 0%, #2d2d2d 100%);
+  border-color: #4a9eff;
+  box-shadow: 0 0 20px rgba(74, 158, 255, 0.3);
+  transform: translateY(-5px);
+}
+
+.button:active {
+  transform: translateY(-2px);
+}
+
+.icon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.button h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-align: center;
+  color: #4a9eff;
+}
+
+.button p {
+  font-size: 0.95rem;
+  color: #a0a0a0;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .button {
+    padding: 20px 15px;
+  }
+
+  .icon {
+    font-size: 2.5rem;
+  }
+
+  .button h3 {
+    font-size: 1.1rem;
+  }
+
+  .button p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  .button {
+    padding: 15px 12px;
+    gap: 10px;
+  }
+
+  .icon {
+    font-size: 2rem;
+  }
+
+  .button h3 {
+    font-size: 1rem;
+  }
+
+  .button p {
+    font-size: 0.85rem;
+  }
+}

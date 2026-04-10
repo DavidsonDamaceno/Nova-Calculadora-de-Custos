@@ -1,0 +1,84 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background: linear-gradient(90deg, #1a1a1a 0%, #252525 100%);
+  border-bottom: 2px solid #333333;
+  margin-bottom: 30px;
+}
+
+.backButton {
+  background: linear-gradient(135deg, #4a9eff 0%, #2e7bb4 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.backButton:hover {
+  background: linear-gradient(135deg, #2e7bb4 0%, #1f5a8c 100%);
+  box-shadow: 0 0 15px rgba(74, 158, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.backButton:active {
+  transform: translateY(0);
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  font-size: 1.8rem;
+  color: #4a9eff;
+  font-weight: 600;
+  margin: 0;
+}
+
+.spacer {
+  width: 100px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+  }
+
+  .backButton {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .spacer {
+    width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 12px;
+    margin-bottom: 15px;
+  }
+
+  .title {
+    font-size: 1.1rem;
+  }
+
+  .backButton {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+
+  .spacer {
+    display: none;
+  }
+}
